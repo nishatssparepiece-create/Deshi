@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"secondary-container":"#f6dfc0","inverse-surface":"#303030","tertiary":"#4f361e","surface-variant":"#e4e2e1","on-background":"#1b1c1c","primary-fixed-dim":"#a3d1b3","on-primary-container":"#a3d1b3","error-container":"#ffdad6","secondary-fixed":"#f6dfc0","on-tertiary":"#ffffff","on-secondary-fixed":"#251a07","primary-container":"#315b43","on-secondary-container":"#726249","surface-container-highest":"#e4e2e1","on-tertiary-fixed-variant":"#5c4128","surface-container-lowest":"#ffffff","on-primary-fixed":"#002111","on-secondary":"#ffffff","surface-bright":"#fcf9f8","secondary-fixed-dim":"#d9c4a5","on-secondary-fixed-variant":"#53452e","on-error":"#ffffff","surface-tint":"#3d674e","outline-variant":"#c1c8c1","on-tertiary-container":"#e6bf9f","surface-container-high":"#eae7e7","on-surface":"#1b1c1c","on-primary-fixed-variant":"#254f38","surface":"#fcf9f8","primary":"#19432d","surface-container-low":"#f6f3f2","tertiary-fixed-dim":"#e6bf9f","primary-fixed":"#bfedce","surface-dim":"#dcd9d9","tertiary-container":"#694d33","on-tertiary-fixed":"#2b1703","tertiary-fixed":"#ffdcbf","on-error-container":"#93000a","background":"#fcf9f8","on-surface-variant":"#414943","inverse-on-surface":"#f3f0ef","on-primary":"#ffffff","surface-container":"#f0eded","error":"#ba1a1a","outline":"#717972","secondary":"#6c5c44","inverse-primary":"#a3d1b3"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"gutter-mobile":"1rem",margin:"3rem",gutter:"1.5rem","space-xl":"2.5rem","margin-mobile":"1.25rem","space-xs":"0.25rem","space-md":"1rem","space-sm":"0.5rem","space-2xl":"4rem","space-lg":"1.5rem"},fontFamily:{"headline-md":["Playfair Display"],"headline-lg":["Playfair Display"],"headline-lg-mobile":["Playfair Display"],"price-md":["Plus Jakarta Sans"],"display-lg-mobile":["Playfair Display"],"body-lg":["Plus Jakarta Sans"],"display-lg":["Playfair Display"],"body-md":["Plus Jakarta Sans"],"price-lg":["Plus Jakarta Sans"],"headline-sm":["Playfair Display"],"label-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"]},fontSize:{"headline-md":["1.5rem",{lineHeight:"1.35",letterSpacing:"0",fontWeight:"500"}],"headline-lg":["2.5rem",{lineHeight:"1.25",letterSpacing:"-0.01em",fontWeight:"500"}],"headline-lg-mobile":["1.75rem",{lineHeight:"1.3",letterSpacing:"0",fontWeight:"500"}],"price-md":["1.125rem",{lineHeight:"1.2",fontWeight:"600"}],"display-lg-mobile":["2.25rem",{lineHeight:"1.2",letterSpacing:"-0.01em",fontWeight:"600"}],"body-lg":["1.125rem",{lineHeight:"1.6",fontWeight:"400"}],"display-lg":["3.5rem",{lineHeight:"1.15",letterSpacing:"-0.02em",fontWeight:"600"}],"body-md":["1rem",{lineHeight:"1.5",fontWeight:"400"}],"price-lg":["1.5rem",{lineHeight:"1.2",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-sm":["1.25rem",{lineHeight:"1.4",letterSpacing:"0.01em",fontWeight:"600"}],"label-md":["0.875rem",{lineHeight:"1.25",letterSpacing:"0.04em",fontWeight:"600"}],"label-sm":["0.75rem",{lineHeight:"1.2",letterSpacing:"0.08em",fontWeight:"600"}],"body-sm":["0.875rem",{lineHeight:"1.5",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col"><header class="fixed top-0 w-full z-50 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="bg-primary-container text-on-primary py-space-xs px-gutter-mobile lg:px-margin"><div class="max-w-[1360px] mx-auto flex items-center justify-between font-label-sm text-label-sm"><div class="hidden md:flex items-center gap-space-xs text-on-primary/80"><span class="material-symbols-outlined text-[14px]">eco</span><span>Artisanal Jute Heritage</span></div><p class="flex-1 text-center truncate px-space-sm font-label-sm text-label-sm text-on-primary tracking-wide">Thoughtfully crafted in Bangladesh. Made for a greener tomorrow. <span class="hidden sm:inline mx-space-xs opacity-60">•</span> <span class="hidden sm:inline opacity-90">Free shipping in Dhaka on orders over ৳2,000</span></p><div class="flex items-center gap-space-sm shrink-0"><button class="hover:text-primary-fixed transition-colors font-label-sm text-label-sm flex items-center gap-0.5" type="button"><span>BDT ৳</span><span class="opacity-50">|</span><span>EN</span></button></div></div></div><div class="h-20 bg-surface/90 backdrop-blur-xl px-gutter-mobile lg:px-margin"><div class="max-w-[1360px] mx-auto h-full flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><a class="flex items-center gap-space-sm" data-path="home" href="#"><img alt="deshi logo.png" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDt460hIDBdyxtHb_pnGPSnFEpaslQuvfsa49gM-3jfXa-xgErP4YUeyc2z9XQTQVHOlmBmtTceKO_nNdMs7mkG9bay0c9TKkvP7XsJu1MEWFQY-uqRde7909WOOPBlMNUk_0evIpftNVNRiTWBNjGZDhTkOOC2bcD3oKa2i4eLfFM19HBA_MW4HQZ9plwuTIQ4_ojUzWtFabWvldc34Qq7w5KE0-7tIkpkmDqb_qftE1y5a62fC-dqeS4"/><span class="font-headline-sm text-headline-sm tracking-tight text-primary font-semibold">DESHI</span></a></div><nav class="hidden lg:flex items-center gap-space-lg" data-active-classes="text-primary font-semibold border-b-2 border-primary pb-1"><a aria-current="page" class="transition-colors tracking-wide text-primary font-semibold border-b-2 border-primary pb-1" data-path="home" href="#">Home</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="shop-all" href="#">Shop All</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="bags-and-totes" href="#">Bags &amp; Totes</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="home-decor" href="#">Home Decor</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="storage-and-living" href="#">Storage &amp; Living</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors tracking-wide" data-path="our-story" href="#">Our Story</a></nav><div class="flex items-center gap-space-sm"><button aria-label="Search store" class="p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[22px]">search</span></button><button aria-label="Saved wishlist" class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute top-1 right-1 h-4 w-4 rounded-full bg-secondary text-on-secondary font-label-sm text-[10px] flex items-center justify-center font-bold">2</span></button><button aria-label="Shopping cart" class="relative p-space-xs text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors rounded-lg flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="absolute top-1 right-1 h-4 w-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center font-bold">3</span></button><a aria-label="Account profile" class="flex items-center justify-center ml-space-xs shrink-0" data-path="customer-account" href="#"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></a></div></div></div></header><main class="w-full pt-28 bg-surface flex-1"><div class="flex flex-col w-full">
+<!-- 1. Hero Section (Editorial Bleed Under Header) -->
+<section class="relative w-full -mt-28 overflow-hidden bg-surface-container-low">
+<div class="relative min-h-[92vh] flex items-center justify-center">
+<!-- Background Image with Scrim -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="Sun-dappled modern Scandinavian living room adorned with authentic handwoven Bangladeshi golden jute area rugs, architectural jute cylinder storage baskets beside an olive tree in ceramic planter, natural linen armchair, warm organic light cascading across raw woven fibers, warm sandy and forest green accents, high aesthetic editorial interior photography" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDv5zvje3zZvXI6qHordTibHg8RUquvj7JExQSVZAx_DfvbYnwOURu8K8xEFI6cz_FYY35xcNulH9kW9SRXSfsfWkn45QU9wv5QkDgyb5f3IZLVgqyvIpUlRVTHE936qJQ0N82wO1hW95A0HQrvfztYTggumMh0CGokwtSI93zo0vg96rEXkqzGcYsgNukknGEgoSNvgI0HEyLjnSUBMjb4tHVSD-JgTxjbwfiw8R8T')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/85 via-on-surface/60 to-on-surface/20"></div>
+<!-- Hero Content -->
+<div class="relative z-10 max-w-[1360px] w-full mx-auto px-gutter-mobile lg:px-margin pt-40 pb-space-2xl flex flex-col justify-center">
+<div class="max-w-2xl text-on-primary">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1 rounded-full bg-surface-bright/15 backdrop-blur-md mb-space-lg text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">compost</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">100% Pure Bengal Jute</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile lg:text-display-lg text-surface-bright font-semibold leading-[1.1] tracking-tight">
+            Rooted in Craft.<br/>
+<span class="italic font-normal text-secondary-fixed">Made for Modern Living.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-container mt-space-md max-w-xl leading-relaxed">
+            Discover thoughtfully designed jute essentials, crafted by skilled rural hands across Bangladesh. Elevate your sanctuary with sustainable, timeless textures.
+          </p>
+<div class="flex flex-wrap items-center gap-space-md mt-space-xl">
+<a class="inline-flex items-center justify-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-xl py-4 rounded transition-all transform hover:-translate-y-0.5 shadow-md" data-path="shop-all" href="#">
+<span>Explore Collection</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-sm bg-surface-bright/20 hover:bg-surface-bright/35 backdrop-blur-sm text-surface-bright font-label-md text-label-md px-space-xl py-4 rounded transition-all" data-path="our-story" href="#">
+<span>Discover Our Story</span>
+</a>
+</div>
+<!-- Trust Badges Under Hero -->
+<div class="pt-space-2xl flex flex-wrap items-center gap-x-space-xl gap-y-space-sm text-surface-container font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">spa</span>
+<span>100% Biodegradable Golden Fiber</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">diversity_1</span>
+<span>Rural Women Artisan Direct</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">local_shipping</span>
+<span>Nationwide Express Delivery</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Shop by Category (Editorial Visual Grid of 6) -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">Organized By Space</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-space-xs">Shop by Category</h2>
+</div>
+<a class="group inline-flex items-center gap-space-xs font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors" data-path="shop-all" href="#">
+<span>Explore All Curations</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Category 1 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="bags-and-totes" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial product photo of artisanal woven golden jute laptop tote bag and structured market handbag styled neatly on clean natural linen table, subtle morning sunlight, minimal Scandinavian composition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZ2e574Mpi-K67hMzUnM00w0a-Zx5gQTUuIdGDg1aAciP_RjwjxQlXPJ2CHh3POky8xFoSFlJtoiJQN_XPu6YznINvHzqiRIQbzdHDg7xeOVimovtfpL3zt1BVThHGNXtwsbQ8d2WpXzI2jHqAwdKEvs2FzTN2ZWnYf1uRHFodwd19rEAunribZsOD9EDjVpTExvQmQXRRz99vlEE1eBhbgtbZsTYdvWud-UyMPQTC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Everyday Carry</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Bags &amp; Totes</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+<!-- Category 2 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="home-decor" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist home decor featuring a circular natural fiber jute mirror and woven macrame wall tapestry mounted on warm chalk white textured wall, soft architectural lighting, serene zen ambience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0ptdAaGjR44P5Is8eWnwDHSqpnCsqSQBSaXvZe_Dh33TERYZVQKY7U1uiLadwhXFn-yovCWK9e70GUzRIydXL1FT-kywYpEqAEHb8aIKVFlWbJh58UntXJF41E3iNIX7gtedNwxFaKZdABBXqBD3vv8BIuVqAi2KpTjjMVat8uDl6kid26NYAqqdoyif7VwBRrcq5BvUYzY4fBiFmxZKOrLv2lTArzFC2_1vCvtmU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Wall &amp; Living Accent</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Home Decor</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+<!-- Category 3 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="storage-and-living" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Set of cylindrical braided jute storage bins and laundry baskets nested in tidy contemporary bedroom, containing clean linen blankets, warm wood floor, neutral beige tone styling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnv3bTeTeQwIjDFiV5cKwFDIq1B90ZKl37unQ2qVRScE47lv2lf9tsrRf56pFR2wP4d1zeVCkLL4HNKAPr_zgKjqCRgE8muY0RpgIoi3OZN6AYia1dstLso1QbA3OFjpvrEH6aUle34o3FlLxka8j8y5I8J3UrlQ0aCW28ghxc2xELmMH1pI4adwYUBLLkmbypyNAKyw3q7erYrJmTtsRb6PZK9pHbdJlx2go1eYsk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Functional Warmth</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Storage &amp; Organization</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+<!-- Category 4 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="shop-all" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Editorial tablescape showing braided jute circular placemats and natural table runner, handmade stoneware ceramic tableware, brass cutlery, and wild dried grasses in vase, overhead gentle daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBky9QdBjfb8Y9jhzEoNH8oJZVUOmT3xO3XERTXu88jCeMfIIE_FNxuykBr3CKDAaoXftdtBUhZTG4hhewPT512ScezoGzZ5VU-DvLylT47dNqR6xMOZuDerqPZ717clx6DX0kZgvGFFMwCy4HyaJokigs3r601BgRMmQcV-3Mos5qZeBTkonPdUbVd7iRswZUY19tlX3K2yvv7b2jXXfPq-YyLx8cZoIChSIMPe_FK"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Mindful Dining</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Table &amp; Kitchen</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+<!-- Category 5 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="shop-all" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artisanal scalloped edge natural jute area rug laid out on polished light oak floor with morning window shadows, subtle organic texture, Japanese-Scandinavian wabi sabi aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBuw9EnDva12TYc8n7qM64929SlVUcA7w_oVbnSDtZJ6Sz1eGswvZAoM7_cP5L5XJdN0dEl6pZmCL-H4EiIv3lAyyIbr7XaMFFhQgqsHE7IGqyuhIcVnKB-v_gLrI5O9e51onErsZc3CTCnIkTKDLM_XQJJGaSriXo5CgspiPaxh55GB0o0lrEc2q0ZiTan8XOyWuv-38nkjLIUBTnIE7QF6JrUrRFYX_rFMLw3txq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Grounding Textures</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Rugs &amp; Mats</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+<!-- Category 6 -->
+<a class="group relative block bg-surface-container-low rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow" data-path="shop-all" href="#">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Collection of handcrafted jute planter sleeves and woven desktop catchall trays displayed on walnut desk alongside architectural sketchbook and ceramic mug" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK1eZJXbHDDsvnxRrA1pioQgDEPLXpSReUNlt88_nCKbrQ04uSomZVYbxHkqWoWftidzVY5wAzSD3mNOQejDcpI1iorQ7IijRMG26z08SFO8r7NPhUQmqG_3FaKk2E0QYvtV5zn0V3ixw1GgUsC5Pk7_iPcpFJy3qLRABHmN9rFPE2TvmNpjCmq7Xv8CXAMMAJPCXEPTVfO7TykoJS69FWTGrJvdZmbfboMz2FR_TX"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/75 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 inset-x-0 p-space-lg flex items-end justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Meaningful Accents</span>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright mt-0.5 font-medium">Gifts &amp; Accessories</h3>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- 3. Curated Best Sellers Grid (6 Realistic Product Cards with BDT) -->
+<section class="w-full py-space-2xl bg-surface-container-low">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
+<div>
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded bg-secondary-container text-on-secondary-fixed mb-space-xs">
+<span class="material-symbols-outlined text-[15px]">grade</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">Customer Favorites</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary">Curated Best Sellers</h2>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors inline-flex items-center gap-space-xs" data-path="shop-all" href="#">
+<span>View All Products</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- 6 Product Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<!-- Product 1 -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Classic handmade golden jute tote bag with thick comfortable cotton webbing handles standing upright against warm sand textured background studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANjC0FiOJkQXWmHLRpFkjwRkmb41UkcnoXodBUkvW8qpYS9_sgo1rCDc4fnCWBFwt_JWnfCuxc0qQxhVaUxCj72s4x1saF30cUHxBoyHTw8umWvAv1IZGApwz_cXhfIORdKvK2d3aoBSyRwaY3o7IUe0h96tbJt7AvGkF77R33znQX3-nv8yNr3Xmnh7rHXpVxnvXEe9pJ7H5qGZmcepDd61Cgn0QhDTG1YIzEOn5l"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>4.9</span>
+<span class="text-outline">(128)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Everyday Tote</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Classic Jute Daily Tote</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">Reinforced interior pockets, weather-resistant bottom panel.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[11px] text-outline uppercase block">Price</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳650</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+<!-- Product 2 (Sale Tag) -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<span class="absolute top-3 left-3 z-10 bg-secondary text-on-secondary font-label-sm text-label-sm px-2 py-0.5 rounded font-semibold">Save ৳100</span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Handcrafted cylinder shape jute storage basket with genuine natural leather loop handles isolated on clean sandy background, tight spiral braid construction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3VdMqJHVj0X-ir_LLipYuvC5fJTisCplv6LNEtbDYSRakgp3BaI3iEgaJ93MBNQVnrkwe6nJuanNpVINK52-1wfqUOztglc0EwIe71-1m4JoCXu_NQHQH5c_1JJ9LkDUY0TfaT3YarjTb9IZv3WAWVCtvFYlaYjeriqyXDAm5ZnTPutDR2uR6ZtYd_UQiV44yiADQRgwl40Mqed7NusXeQA_qohnyysvN2PLROWgx"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>4.9</span>
+<span class="text-outline">(94)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Living Storage</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Handwoven Cylinder Storage Basket</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">Sturdy spiral weave, handcrafted leather handle accents.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-body-sm text-body-sm text-outline line-through block">৳950</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳850</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Long natural braided jute dining table runner with fringed ends arranged elegantly on natural untreated timber table setting, soft warm shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFv1HxjcLe1HBDzBDCFatZrdOafZNK5yo1lQT7wX6TySdFKItBu6TjjULS8I0P9CFEBf7cNKiQkxaVPBEpw5BjhfFC25kGzaUeIBGMUqSX9uryIY3Tlb1UOHWrEC7kmhfYRuZtYrERhvdaxJ1f6vsmUwbbk3I7w98t5pevlacbXvl4Ua1uJBXqnS2vcU_tVaiXqTUq7uNEJGFiCL34Edi9o63wZBnf2NXroh7FbUQP"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>4.8</span>
+<span class="text-outline">(62)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Dining &amp; Kitchen</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Natural Braided Table Runner</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">72-inch heirloom table center runner, natural raw fiber.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[11px] text-outline uppercase block">Price</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳1,200</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist natural jute planter cover sleeve holding a flourishing green fiddle leaf fig plant, clean studio shot with terracotta and warm ivory tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGy1p93GJf9w5T3nXsUt_XnMy7dLEb5JG02kx3k4nsc9otpzaBTBWISNMAgW1QgmsXWrSgC1EDBgd4vIreYjNqg6ONcqf7rXlDKbtWscDnQLj_QzUES8ajjISHdQJegMdJiZFel8uAMwf4YN17p3RPLG53rsnrMlc-QkCWlznR5f5HYcRI_wc4JYbrUY9D5K1mytLk-D01L439EcGA9M0QDdytrThUQ9lgLkOJ2shU"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>4.9</span>
+<span class="text-outline">(110)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Botanical Accents</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Minimalist Jute Planter Sleeve</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">Fits 8-10 inch planters, water-repellent inner wax coating.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[11px] text-outline uppercase block">Price</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳550</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Bohemian hand-knotted natural jute rope wall hanging tapestry hung on smooth turned oak dowel against muted sage green interior wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1VMWNpxpJH2L-mUctBKoCDmNkWI2YwF-Tp2LsmXu-AuJF6hWIy0drS1Q6QqLzfvr3Vx-gi179BWpssiedS0pEFlQYkLqtzhgE8V-N1dORAE2ZhkjHQyvIKzZ3EP0k4JfR4T7tK3aI_9OiAtPqjjWlaTNMcNKWEQiogVH_xJao6si88fNlqg8L-2LVpYXJo-q1GViBMZ1R6Xhib-7FbzbQZZ7aLG5gQ33NYEOMNpns"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>4.8</span>
+<span class="text-outline">(45)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Wall Art</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Boho Jute Rope Wall Tapestry</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">Hand-knotted macrame pattern, natural teak wood bar.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[11px] text-outline uppercase block">Price</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳750</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Large woven jute laundry hamper basket with matching woven lid and dual woven rope carrying handles, high-end editorial bathroom decor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-bQ0nf3A0ZPaWRNbbmhaNIFbP5K7ocVANJrATQvm3R0no6wF48OROkjXR09KUA8pW_V5Od2-oP3E292zeP0PS-yk4b_FoWp4KWNKR8_1Qza5z2l2i5sCP8vnO_8aC4WDq1CKmR8XkCGIPtwvxFHPzbzJ56Qvpx8Siy-p2gH3FU-C2SCMa03r7MessnoU5sCQWB9p4nOsJNGmZWulT0UMszaRhgA0sJ_28bH11m8ma"/>
+<button aria-label="Add to wishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-surface-bright/90 backdrop-blur-sm px-space-xs py-0.5 rounded text-on-surface flex items-center gap-1 font-label-sm text-[11px] font-semibold">
+<span class="material-symbols-outlined text-secondary text-[14px]">star</span>
+<span>5.0</span>
+<span class="text-outline">(78)</span>
+</div>
+</div>
+<div class="pt-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Master Living</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1 font-medium group-hover:text-primary transition-colors">Handcrafted Jute Laundry Hamper</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-1 mt-1">Extra-large 65L capacity with removable washable cotton liner.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[11px] text-outline uppercase block">Price</span>
+<span class="font-price-lg text-price-lg text-primary font-bold">৳1,450</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-2.5 rounded transition-all active:scale-95" onclick="let t=this; t.innerText='Added ✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Quick Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Quick Add
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Brand Story / Artisan Craftsmanship Section -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Visual Story Left Column -->
+<div class="lg:col-span-6 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-lg aspect-[4/4.5] bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Skilled Bangladeshi rural woman artisan working with golden jute fiber on traditional floor loom in peaceful village workshop atelier, authentic smile, sunlight illuminating raw natural fibers, cultural dignity documentary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkyMnen0nG8aGXIMCiJcmm0uoIFrRYCQTzsqbR49B7joTNGpHkixcPaXyJlHL2WgV9-IwANW90oJ6E-W2ofis-QNeoDgsewhIaDQiipJNQN8LjnlfW0Vx4VzV5VsX7nZmWy19WqSRDfsSYgh02N7UhsPOwShsrGPAS4i1bVg53flfTcLk0P6jjrY1KDDlPSqviGlw_Sfxcd8wNzhYBKsV9I8mWV_z76xPirSUr7uT2"/>
+</div>
+<!-- Floating Editorial Inset Card -->
+<div class="absolute -bottom-6 -right-4 sm:right-6 bg-surface-container-lowest p-space-md sm:p-space-lg rounded-xl shadow-xl max-w-xs border-0">
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+<span class="font-label-md text-label-md font-bold text-primary">Direct Atelier Sourced</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rangpur • Jessore • Bogura artisan cooperatives.</p>
+</div>
+</div>
+<!-- Typography Right Column -->
+<div class="lg:col-span-6 flex flex-col justify-center lg:pl-space-lg pt-space-lg lg:pt-0">
+<div class="inline-flex items-center gap-space-xs mb-space-sm">
+<span class="h-px w-8 bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">The Artisan Direct Promise</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary leading-tight font-medium">
+            Every Thread Has a Story.
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-space-md leading-relaxed">
+            Behind every DESHI creation is a skilled artisan, a generation of regional craftsmanship, and an enduring commitment to sustainable Bangladeshi livelihoods. We partner directly with artisan collectives in Rangpur, Jessore, and Bogura, eliminating intermediaries to ensure fair wages and dignified work.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-sm leading-relaxed">
+            Known historically as the Golden Fibre, native jute absorbs carbon faster than trees, requires minimal water, and leaves zero synthetic footprint behind.
+          </p>
+<!-- Metrics Row -->
+<div class="grid grid-cols-3 gap-space-md py-space-xl mt-space-sm bg-surface-container-low rounded-xl px-space-md">
+<div>
+<span class="font-display-lg-mobile text-primary font-bold block">450+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Rural Artisans Empowered</span>
+</div>
+<div>
+<span class="font-display-lg-mobile text-primary font-bold block">100%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biodegradable Jute</span>
+</div>
+<div>
+<span class="font-display-lg-mobile text-primary font-bold block">Fair</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Living Wage Certified</span>
+</div>
+</div>
+<div class="mt-space-lg">
+<a class="inline-flex items-center gap-space-sm bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-3 rounded transition-colors" data-path="our-story" href="#">
+<span>Read Our Story</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Featured Collection Banner ("Natural Living Collection 2025") -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="relative rounded-2xl overflow-hidden shadow-md min-h-[460px] flex items-center">
+<div class="absolute inset-0 w-full h-full bg-cover bg-center" data-alt="Curated contemporary living room showcasing DESHI 2025 natural living collection with organic jute floor rugs, handcrafted footstool, textured cushions and wall baskets in soft warm sunlight, architectural minimalist styling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYlsTV11ZzL5fsY-Hwm_vqTUVOLmpLYle086tTc1FaoAXF3-DAdZeqJtos1AZLAJPlvUd1Q3n_Ws5ERsYbKNdcQHaIYSCsjV220keYeWAHRjUFhhMjI_B3e74o2KQyIiEhT91Xb6upT3tVVdqSfjS4C5w4NlmIELfwffEKtw1wkSdHv2qEpxJYEVyI-c0tqueEpoqud9rggjg8mOK0M3kOXYj1X9oMEZD7C9ShVb96')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/90 via-on-surface/60 to-transparent"></div>
+<div class="relative z-10 max-w-xl p-space-lg md:p-space-2xl text-on-primary">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-widest font-semibold">Seasonal Showcase</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-surface-bright mt-space-xs leading-tight">
+            Natural Living Collection 2025
+          </h2>
+<p class="font-body-lg text-body-lg text-surface-container mt-space-sm leading-relaxed">
+            Bring warmth, organic texture, and thoughtful craftsmanship into your everyday spaces. Designed for fluid tranquility across both modern apartments and heritage homes.
+          </p>
+<div class="mt-space-lg">
+<a class="inline-flex items-center gap-space-sm bg-primary-fixed text-on-primary-fixed hover:bg-surface-bright font-label-md text-label-md px-space-xl py-3.5 rounded transition-all shadow-md font-semibold" data-path="shop-all" href="#">
+<span>Explore Collection</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. New Arrivals (4 Fresh Items with Green Badge & Direct BDT) -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">Just Off The Handloom</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-space-xs">New Arrivals</h2>
+</div>
+<a class="font-label-md text-label-md text-primary font-semibold hover:text-primary-container transition-colors inline-flex items-center gap-space-xs" data-path="shop-all" href="#">
+<span>View All New Pieces</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- New Arrival 1 -->
+<div class="group bg-surface-container-low rounded-xl p-space-sm sm:p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<span class="absolute top-2.5 left-2.5 z-10 bg-primary text-on-primary font-label-sm text-[11px] px-2 py-0.5 rounded font-semibold tracking-wide">
+                New Arrival
+              </span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Scalloped oval natural jute area rug 4x6 feet laid out smoothly on pale floorboards, distinctive decorative border scallops, natural honey golden tone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK9d-5PUxFgZaMqmPPZ3o8SEr16DqWBK3w_44Z2wB33ZF9dBpe_mzJxmV3VfkpAIbkK1jy-Enmt5hyVJ-yqXJtla94yBYNkGZlFR54KfRTy9tMPw2Oi9XNbTlbwMxp3w5o0pbD26O3UlucGiHp4j42SXzRVaRcsaVK6f7mvULNHkZoCsVQZL5rp4P5f79fZVAo86uZA3ImUPuRHH2Hoy-jVLqkAfijqG_gH5uTTirw"/>
+<button aria-label="Add to wishlist" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="pt-space-sm">
+<span class="font-label-sm text-[11px] text-secondary uppercase tracking-wider">Area Rugs</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5 font-medium group-hover:text-primary transition-colors">Scalloped Oval Jute Rug (4x6 ft)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Ornate scalloped border, tightly woven flat weave.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase block">Price</span>
+<span class="font-price-md text-price-md text-primary font-bold">৳3,200</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm px-space-md py-2 rounded transition-all" onclick="let t=this; t.innerText='✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Add
+            </button>
+</div>
+</div>
+<!-- New Arrival 2 -->
+<div class="group bg-surface-container-low rounded-xl p-space-sm sm:p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<span class="absolute top-2.5 left-2.5 z-10 bg-primary text-on-primary font-label-sm text-[11px] px-2 py-0.5 rounded font-semibold tracking-wide">
+                New Arrival
+              </span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Structured travel duffel bag made of heavy-duty laminated golden jute and dark brown vegan leather straps, styled next to a travel passport and brass keys" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8Yf4jWq8eJ6f4hO5_ccYpvQlMjObl4UFuztijP690KvxR8zDWkSNM3Y0GAEc15mFbMcbCV1agQunQwq-yb4TB7Zy7UlS0AThfi6enBogKdPoTXOgl-KgVXdeuEnzxtkwqNleSQ4g-iKupBoQbVvYHS5oXWHz8EKPzoW1E2YR8D0ilQdvnftu1A8G2kuVMSXHrBOaTWZDSROOAPhllqTdu75zRZnWCeerGoGBN7NDq"/>
+<button aria-label="Add to wishlist" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="pt-space-sm">
+<span class="font-label-sm text-[11px] text-secondary uppercase tracking-wider">Travel &amp; Weekend</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5 font-medium group-hover:text-primary transition-colors">Structured Jute Travel Duffel</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Waterproof lining, heavy brass zipper closure.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase block">Price</span>
+<span class="font-price-md text-price-md text-primary font-bold">৳1,850</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm px-space-md py-2 rounded transition-all" onclick="let t=this; t.innerText='✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Add
+            </button>
+</div>
+</div>
+<!-- New Arrival 3 -->
+<div class="group bg-surface-container-low rounded-xl p-space-sm sm:p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<span class="absolute top-2.5 left-2.5 z-10 bg-primary text-on-primary font-label-sm text-[11px] px-2 py-0.5 rounded font-semibold tracking-wide">
+                New Arrival
+              </span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Twin set of cylindrical woven jute bottle holder totes with sturdy braided handles standing upright holding artisanal olive oil bottles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeJlzeEAsMvJbUmxGTHW_hro9dq6eXloU75HmWnHwq5vc5jtkZZ0bttOMOLvxJBtcEns_SlhFQ-oV2QmWsK9HubTAuPszIknz41IfjvKWSZBOA_pCWIylMZIIlu-DoilLTBZMxca2z3tQhxQX5Uy-oVeybCaQiXmIvhm9fFxa_rPw53KSMWTukWs0YCpwSoGPM8h_kWRc0pKos95_EtemAEVPGxJ-q-nKIIj38M1b9"/>
+<button aria-label="Add to wishlist" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="pt-space-sm">
+<span class="font-label-sm text-[11px] text-secondary uppercase tracking-wider">Gift Sets</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5 font-medium group-hover:text-primary transition-colors">Woven Jute Bottle Totes (Set of 2)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Gift carrier bags with padded bases.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase block">Price</span>
+<span class="font-price-md text-price-md text-primary font-bold">৳580</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm px-space-md py-2 rounded transition-all" onclick="let t=this; t.innerText='✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Add
+            </button>
+</div>
+</div>
+<!-- New Arrival 4 -->
+<div class="group bg-surface-container-low rounded-xl p-space-sm sm:p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
+<div>
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden bg-surface-container">
+<span class="absolute top-2.5 left-2.5 z-10 bg-primary text-on-primary font-label-sm text-[11px] px-2 py-0.5 rounded font-semibold tracking-wide">
+                New Arrival
+              </span>
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Six piece set of spiral braided round natural jute coasters tied together with natural cord on light wooden table next to ceramic teacup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXsfM49KMzBBrzVB_qiTTHgunA7Ky4Cu9XbvRVFjLffhIjHrMesQM92Lppbt05uJGY6hkGapiCxOxoZUoUourHaYjuqzgmT0FIBP0oyu6gYEcAKlHP2N7ZlX2-xSn0whl5C77fj42w1dPWhJ7M36JHs7ii2aGkz4SFGl6bu2WGVTFOr38mIefGQ5_Rue_fxCkuJedrU7_KGgMbx3i_QfHef7gXjV9p5ROCgvsq-dBL"/>
+<button aria-label="Add to wishlist" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-surface-bright/90 backdrop-blur-sm flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shadow-sm" onclick="this.classList.toggle('text-error')" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="pt-space-sm">
+<span class="font-label-sm text-[11px] text-secondary uppercase tracking-wider">Dining Accessories</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-0.5 font-medium group-hover:text-primary transition-colors">Braided Round Coaster Set (6 pcs)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Heat-resistant, 4-inch diameter beverage coasters.</p>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between mt-auto">
+<div>
+<span class="font-label-sm text-[10px] text-outline uppercase block">Price</span>
+<span class="font-price-md text-price-md text-primary font-bold">৳420</span>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm px-space-md py-2 rounded transition-all" onclick="let t=this; t.innerText='✓'; t.classList.add('bg-primary-container'); setTimeout(()=&gt;{t.innerHTML='Add'; t.classList.remove('bg-primary-container')}, 1800);" type="button">
+              Add
+            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Why Choose DESHI (4-Column Iconography Pillars) -->
+<section class="w-full py-space-2xl bg-surface-container">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="text-center max-w-xl mx-auto mb-space-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">Our Principles</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-space-xs">Why Choose DESHI</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-space-xs">Harmonizing heritage craft with conscious contemporary lifestyle design.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Pillar 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed mb-space-md">
+<span class="material-symbols-outlined text-[28px]">handshake</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Artisan Direct</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+            Direct equitable partnerships with skilled Bangladeshi craftswomen, bypassing middlemen to guarantee living wage security and artisan autonomy.
+          </p>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed mb-space-md">
+<span class="material-symbols-outlined text-[28px]">architecture</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Thoughtful Design</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+            Rooted in minimalism and functional simplicity. Every piece is proportioned intentionally to elevate both contemporary and traditional residences.
+          </p>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-lg bg-primary-fixed-dim flex items-center justify-center text-on-primary-fixed-variant mb-space-md">
+<span class="material-symbols-outlined text-[28px]">eco</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">100% Golden Fiber</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+            Pure, unadulterated jute harvested from local river deltas. Naturally biodegradable, compostable, and kind to the environment.
+          </p>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container mb-space-md">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Crafted with Care</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs leading-relaxed">
+            Meticulous multi-tier knotting and dense weave structures engineered to endure daily family living for years to come.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Customer Testimonials & Reviews -->
+<section class="w-full py-space-2xl bg-surface">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-space-xl gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold">Loved Across The Country</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-primary mt-space-xs">Stories From Our Community</h2>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Verified Local Reviews</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Review 1: Dhaka -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “The laundry hamper transformed my bathroom aesthetic. Incredibly sturdy and the weave is so uniform. Arrived in Gulshan within 48 hours. Proudly made in Bangladesh!”
+            </p>
+</div>
+<div class="pt-space-lg mt-space-md flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface font-semibold">Tahmina K.</h4>
+<span class="font-body-sm text-[13px] text-on-surface-variant">Gulshan, Dhaka</span>
+</div>
+<span class="font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container text-primary font-medium">Verified Buyer</span>
+</div>
+</div>
+<!-- Review 2: Chittagong -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “I ordered the scalloped jute rug and cylinder organizers for our seaside apartment. The natural raw tactile quality is exceptional — truly international luxury standard.”
+            </p>
+</div>
+<div class="pt-space-lg mt-space-md flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface font-semibold">Zubair Ahmed</h4>
+<span class="font-body-sm text-[13px] text-on-surface-variant">Khulshi, Chittagong</span>
+</div>
+<span class="font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container text-primary font-medium">Verified Buyer</span>
+</div>
+</div>
+<!-- Review 3: Sylhet -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center gap-1 text-secondary mb-space-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed">
+              “The classic tote has become my everyday essential for carrying my laptop and documents. Knowing it directly supports women weavers in Jessore makes it so meaningful.”
+            </p>
+</div>
+<div class="pt-space-lg mt-space-md flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-[16px] text-on-surface font-semibold">Nusrat Jahan</h4>
+<span class="font-body-sm text-[13px] text-on-surface-variant">Zindabazar, Sylhet</span>
+</div>
+<span class="font-label-sm text-[11px] px-2 py-0.5 rounded bg-surface-container text-primary font-medium">Verified Buyer</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Newsletter Subscription Block -->
+<section class="w-full pb-space-2xl bg-surface">
+<div class="max-w-[1360px] mx-auto px-gutter-mobile lg:px-margin">
+<div class="bg-primary text-on-primary rounded-2xl p-space-xl md:p-space-2xl shadow-lg relative overflow-hidden">
+<!-- Subtle Ambient Texture Overlay -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-primary-fixed/10 filter blur-3xl pointer-events-none"></div>
+<div class="relative z-10 max-w-2xl mx-auto text-center">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest font-semibold">Join The Movement</span>
+<h2 class="font-headline-lg text-headline-lg-mobile lg:text-headline-lg text-surface-bright mt-space-xs font-medium">
+            Stay Connected with DESHI
+          </h2>
+<p class="font-body-md text-body-md text-surface-container mt-space-sm leading-relaxed">
+            Receive intimate dispatches from our weaver ateliers, early releases of limited runs, and thoughtful guides to eco-conscious living.
+          </p>
+<form class="mt-space-lg flex flex-col sm:flex-row gap-space-xs max-w-lg mx-auto" id="newsletter-form" onsubmit="event.preventDefault(); document.getElementById('nl-success').classList.remove('hidden'); document.getElementById('nl-inputs').classList.add('hidden');">
+<div class="flex flex-col sm:flex-row gap-space-xs w-full" id="nl-inputs">
+<input class="flex-1 px-space-md py-3.5 bg-surface-bright text-on-surface rounded font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-fixed" placeholder="Enter your email address" required="" type="email"/>
+<button class="bg-secondary text-on-secondary hover:bg-secondary/90 font-label-md text-label-md px-space-xl py-3.5 rounded transition-all whitespace-nowrap font-semibold shadow-sm" type="submit">
+                Subscribe
+              </button>
+</div>
+<div class="hidden text-center py-2 px-4 rounded bg-surface-bright/20 backdrop-blur-sm text-surface-bright font-label-md text-label-md w-full" id="nl-success">
+              Thank you for subscribing to our conscious collective!
+            </div>
+</form>
+<p class="font-label-sm text-[12px] text-surface-container/70 mt-space-md">
+            By joining, you respect and champion sustainable living in Bangladesh. No spam, ever.
+          </p>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low text-on-surface pt-space-2xl pb-space-xl px-gutter-mobile lg:px-margin"><div class="max-w-[1360px] mx-auto"><div class="bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl mb-space-2xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md"><div class="max-w-xl"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Ethical • Sustainable • Local</span><h3 class="font-headline-md text-headline-md text-primary mt-space-xs">Stay Connected with DESHI</h3><p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">Join our circular community. Receive stories from our rural weaver ateliers and seasonal collection previews.</p></div><form class="flex flex-col sm:flex-row gap-space-xs w-full md:w-auto min-w-[320px]" onsubmit="return false;"><input class="px-space-md py-space-sm bg-surface rounded-lg font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary w-full" placeholder="Enter your email address" type="email"/><button class="bg-primary hover:bg-primary-container text-on-primary font-label-md text-label-md px-space-lg py-space-sm rounded-lg transition-colors whitespace-nowrap" type="button">Subscribe</button></form></div></div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-space-xl pb-space-2xl"><div class="lg:col-span-4 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-md text-headline-md text-primary tracking-tight font-bold">DESHI</span><span class="h-4 w-px bg-outline-variant"></span><span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Golden Fibre Living</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Traditional craftsmanship. Contemporary design. Meaningful impact. Championing native Bangladeshi jute artisans through fair living wages and mindful silhouette.</p><div class="flex items-center gap-space-sm pt-space-xs"><div class="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container rounded-full"><span class="material-symbols-outlined text-[16px] text-primary">verified</span><span class="font-label-sm text-label-sm text-on-surface">100% Direct Fair Sourced</span></div><div class="inline-flex items-center gap-space-xs px-space-sm py-1 bg-surface-container rounded-full"><span class="material-symbols-outlined text-[16px] text-secondary">compost</span><span class="font-label-sm text-label-sm text-on-surface">Biodegradable</span></div></div></div><div class="lg:col-span-2 sm:col-span-1"><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md font-semibold">Shop Collection</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="shop-all" href="#">All Products</a></li><li><a class="hover:text-primary transition-colors" data-path="bags-and-totes" href="#">Bags &amp; Totes</a></li><li><a class="hover:text-primary transition-colors" data-path="home-decor" href="#">Home Decor</a></li><li><a class="hover:text-primary transition-colors" data-path="storage-and-living" href="#">Storage &amp; Organization</a></li><li><a class="hover:text-primary transition-colors" data-path="shop-all" href="#">Table &amp; Kitchen</a></li><li><a class="hover:text-primary transition-colors" data-path="shop-all" href="#">New Arrivals</a></li></ul></div><div class="lg:col-span-3 sm:col-span-1"><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md font-semibold">About &amp; Impact</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="our-story" href="#">Our Story</a></li><li><a class="hover:text-primary transition-colors" data-path="our-story" href="#">Rural Artisan Partnerships</a></li><li><a class="hover:text-primary transition-colors" data-path="our-story" href="#">Sustainable Jute Heritage</a></li><li><a class="hover:text-primary transition-colors" data-path="our-story" href="#">Transparency &amp; Materials</a></li><li><a class="hover:text-primary transition-colors" data-path="our-story" href="#">Zero Plastic Commitment</a></li></ul></div><div class="lg:col-span-3 sm:col-span-1"><h4 class="font-headline-sm text-headline-sm text-on-surface mb-space-md font-semibold">Customer Care</h4><ul class="space-y-space-sm font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="customer-care" href="#">Shipping &amp; Delivery in Bangladesh</a></li><li><a class="hover:text-primary transition-colors" data-path="customer-care" href="#">Frequently Asked Questions</a></li><li><a class="hover:text-primary transition-colors" data-path="customer-care" href="#">Returns &amp; Exchanges</a></li><li><a class="hover:text-primary transition-colors" data-path="order-tracking" href="#">Track Order</a></li><li><a class="hover:text-primary transition-colors" data-path="customer-care" href="#">Contact Dhaka Atelier Studio</a></li></ul></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-wrap items-center gap-space-xs font-label-sm text-label-sm"><span class="text-on-surface-variant mr-space-xs">Payment Options:</span><span class="px-space-sm py-1 bg-surface-container-highest rounded text-on-surface font-semibold">bKash</span><span class="px-space-sm py-1 bg-surface-container-highest rounded text-on-surface font-semibold">Nagad</span><span class="px-space-sm py-1 bg-surface-container-highest rounded text-on-surface font-semibold">Visa</span><span class="px-space-sm py-1 bg-surface-container-highest rounded text-on-surface font-semibold">Mastercard</span><span class="px-space-sm py-1 bg-surface-container-highest rounded text-on-surface font-semibold">Cash on Delivery</span></div><div class="flex flex-col sm:flex-row items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm"><p>© 2025 DESHI Bangladesh. All rights reserved.</p><div class="flex items-center gap-space-sm"><a class="hover:text-on-surface transition-colors" data-path="customer-care" href="#">Terms of Service</a><span class="opacity-40">•</span><a class="hover:text-on-surface transition-colors" data-path="customer-care" href="#">Privacy Policy</a></div></div></div></div></footer></body></html>

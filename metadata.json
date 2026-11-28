@@ -1,0 +1,8 @@
+{
+  "name": "DESHI — Sustainable Jute Lifestyle",
+  "description": "Woven by hands. Made for life. Premium, design-led sustainable jute bags, home living, and everyday essentials handcrafted by artisans across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

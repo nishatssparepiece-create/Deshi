@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FAF7F2;
+  --color-surface: #FFFFFF;
+  --color-jute-sand: #D9C6A5;
+  --color-jute-tan: #B8935A;
+  --color-earth-brown: #3B2A1E;
+  --color-forest-green: #2F5D50;
+  --color-terracotta: #C2603A;
+  --color-muted: #7A6A5C;
+  --color-border-warm: #E8DFD0;
+
+  --font-serif: "Cormorant Garamond", "Noto Sans Bengali", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  :root {
+    --bg-cream: #FAF7F2;
+    --bg-surface: #FFFFFF;
+    --jute-sand: #D9C6A5;
+    --jute-tan: #B8935A;
+    --earth-brown: #3B2A1E;
+    --forest-green: #2F5D50;
+    --terracotta: #C2603A;
+    --muted-text: #7A6A5C;
+    --border-warm: #E8DFD0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--bg-cream);
+    color: var(--earth-brown);
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #2F5D50;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle CSS-only jute weave texture for editorial sections */
+.bg-jute-weave {
+  background-color: #FAF7F2;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(184, 147, 90, 0.055) 0px,
+      rgba(184, 147, 90, 0.055) 1px,
+      transparent 1px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(59, 42, 30, 0.04) 0px,
+      rgba(59, 42, 30, 0.04) 1px,
+      transparent 1px,
+      transparent 8px
+    );
+}
+
+.bg-jute-weave-dark {
+  background-color: #3B2A1E;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(217, 198, 165, 0.06) 0px,
+      rgba(217, 198, 165, 0.06) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(217, 198, 165, 0.04) 0px,
+      rgba(217, 198, 165, 0.04) 1px,
+      transparent 1px,
+      transparent 10px
+    );
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
